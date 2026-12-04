@@ -1,0 +1,11 @@
+BASE PÁGINA 01 — VERSIÓN 28
+Base exclusiva: versión 27.
+
+Cambios:
+- Historial: cabecera dinámica enlazada al identificador del proyecto activo (nombre, foto/documento, estado, puntos, vueltas y progreso). Ya no reutiliza la ficha estática de otro proyecto.
+- Historial: columna Cantidad sustituida por Color del hilo; cada vuelta muestra su color y una muestra visual.
+- Totales inferiores: tres valores alineados debajo de Total de puntos, Total de vueltas y Tiempo de elaboración. El tiempo aparece como — porque la aplicación todavía no registra duración real.
+- Totales posicionados en la franja inferior.
+- Eliminados los adornos negros de las esquinas inferiores.
+- Selector de color: el área invisible del botón Terminar proyecto deja de interceptar toques mientras el menú de colores está abierto; se puede seleccionar Burdeos, Beige y el resto sin abrir la confirmación.
+- No se modifican las fórmulas, cálculos, ni el comportamiento de finalización del proyecto.

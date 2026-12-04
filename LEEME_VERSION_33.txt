@@ -1,0 +1,10 @@
+MI CUADERNO DE CROCHÉ — VERSIÓN 33
+Base: versión 32.
+
+Cambios:
+- Botón Guardar más estrecho, en tono crema como el contador de puntos, y contenido dentro de la franja marrón.
+- Guardar persiste el proyecto activo y vuelve automáticamente a Mis proyectos.
+- La barra de colores representa solo el avance de la vuelta actual. Ya no se fuerza al 100% cuando el proyecto está finalizado; con contador a cero queda vacía y vuelve a comenzar en cada vuelta.
+- Mis proyectos y el historial ocupan la altura completa de la pantalla móvil, usando la misma medida vertical que el contador.
+- La lista conserva su desplazamiento interno; el botón Nuevo proyecto y la decoración quedan en la parte inferior.
+- No se modifican las fórmulas ni los cálculos de aumentos, disminuciones o cadenetas.

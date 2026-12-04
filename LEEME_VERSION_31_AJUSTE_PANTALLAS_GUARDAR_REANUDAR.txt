@@ -1,0 +1,13 @@
+BASE PÁGINA 01 — VERSIÓN 31
+Base: versión 30.
+
+Cambios:
+- Ajuste del alto de las pantallas para reducir el pequeño desplazamiento vertical que se producía en móvil.
+- Reinicio reforzado del scroll al cambiar entre inicio, contador, historial y Mis proyectos.
+- Historial y Mis proyectos recuperan su proporción natural; dejan de estirarse a la altura completa de la aplicación.
+- En Mis proyectos, la lista ocupa la zona superior y tiene desplazamiento vertical independiente.
+- El botón Nuevo proyecto queda debajo de la lista, separado de las tarjetas; la decoración queda anclada abajo.
+- Nuevo botón Guardar en el encabezado marrón del contador, junto al estado del proyecto.
+- Guardar conserva el estado exacto del proyecto (vuelta actual, contador, operación, cantidad, color, historial, etc.), marca el proyecto como Guardado y vuelve a Mis proyectos.
+- Al abrir una tarjeta Guardado, se reanuda el mismo proyecto en el punto exacto donde se dejó y vuelve a mostrarse como En curso.
+- No se han modificado las fórmulas ni los cálculos de tejido.

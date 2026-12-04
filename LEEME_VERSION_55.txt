@@ -1,0 +1,7 @@
+VERSIÓN 55 – Rótulos de controles
+
+- Se limpia el arte de fondo de los antiguos rótulos Operación y Color del hilo para que no queden duplicados.
+- Se incorporan los tres rótulos como texto HTML real: Operación, Cantidad y Color del hilo.
+- Los tres quedan centrados, alineados en una misma fila y ligeramente más abajo, con la misma tipografía y tamaño.
+- Se conserva el resto de la pantalla superior, controles, cálculos, y la esquina inferior de madera de la versión 54.
+- La imagen de portada se conserva sin cambios en esta versión: la sustitución de la aguja todavía requiere una edición gráfica precisa que no he podido verificar.

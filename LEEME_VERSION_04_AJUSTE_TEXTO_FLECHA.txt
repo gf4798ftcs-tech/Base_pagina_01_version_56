@@ -1,0 +1,8 @@
+BASE PÁGINA 01 — VERSIÓN 04
+
+Cambios respecto a la versión 03:
+- Se reduce el tamaño de letra del tipo de punto para evitar que se corte.
+- Se permite que el texto ocupe el espacio disponible sin invadir el icono.
+- Se elimina la flecha añadida por el control HTML.
+- Se conserva únicamente la flecha original que ya aparece en el diseño de fondo.
+- No se modifican el catálogo, la selección, los cálculos ni el resto de la pantalla.

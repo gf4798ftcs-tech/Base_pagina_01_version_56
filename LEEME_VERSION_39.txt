@@ -1,0 +1,14 @@
+MI CUADERNO DE CROCHÉ — VERSIÓN 39
+
+Base: versión 38. La pantalla principal se conserva intacta y aprobada.
+
+Ajustes:
+- Botón Guardar: píldora horizontal tostada, más alargada, contenida en la franja marrón.
+- Guardar conserva la acción existente saveAndExit: marca el proyecto como guardado, persiste el estado y abre Mis proyectos.
+- Mis proyectos: foto ampliada, zona de texto separada y legible, miniaturas completas sin recorte.
+- Cámara y eliminar colocados juntos horizontalmente; el botón de eliminar queda dentro de cada tarjeta.
+- Seis tarjetas visibles de igual altura; los proyectos adicionales continúan mediante desplazamiento.
+- Historial: panel de vueltas ampliado hacia abajo, con el cierre del marco cerca de la parte inferior; cabecera y tabla ensanchadas para cubrir los bordes laterales.
+- Miniatura del proyecto en historial con fondo crema y sin fondo blanco adicional.
+
+No se han modificado fórmulas, cálculos, lógica de vueltas ni datos almacenados.

@@ -1,0 +1,31 @@
+BASE PÁGINA 01 — VERSIÓN 18
+
+Base: versión 17.
+
+Cambios:
+1. Operación:
+   - Se elimina "Mantener" de las opciones visibles.
+   - Las opciones quedan: Aumentos, Disminuciones y Cadenetas.
+   - Los proyectos antiguos que tuvieran Mantener seleccionado se migran a Aumentos.
+   - No se modifica la fórmula existente para aumentos/disminuciones ni la operación de cadenetas.
+
+2. Terminar proyecto:
+   - El botón existente ejecuta confirm() con el texto:
+     "¿Estás segura de que has terminado tu proyecto?"
+   - El diálogo nativo presenta Sí / No.
+   - Si se confirma, state.finished=true, se guarda el proyecto y el indicador de progreso
+     muestra 100%.
+   - Si se cancela, el proyecto continúa sin cambios.
+
+3. Barra entre contador de puntos y contador de vueltas:
+   - Se añade una capa real de progreso sobre la barra impresa en la imagen.
+   - La capa cubre la franja roja estática de la imagen base y conserva el carril beige.
+   - El relleno avanza según puntos marcados / puntos totales de la vuelta.
+   - Cada incremento actualiza el ancho y el color.
+   - El color interpola desde rojo muy claro (#ffcdcd) hasta rojo intenso (#be1826).
+   - Al marcar el proyecto como terminado, la barra visual llega al 100%.
+   - Se actualiza desde render() y desde el evento croche:render.
+
+No se modifican los controles de Tipo de punto, Operación (salvo eliminar Mantener), Cantidad,
+Color del hilo, los botones +/- ni la lógica de guardar vueltas.
+Se renueva la caché del service worker.

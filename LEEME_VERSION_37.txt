@@ -1,0 +1,12 @@
+MI CUADERNO DE CROCHÉ — VERSIÓN 37
+Base: versión 36.
+
+Cambios:
+- Se reduce ligeramente la anchura de la pantalla principal respecto a v36.
+- Contador, Historial y Mis proyectos adoptan exactamente la misma anchura.
+- Botón Guardar más estrecho y contenido dentro de la franja marrón.
+- Totales del Historial desplazados ligeramente hacia abajo.
+- Eliminadas pequeñas marcas verticales de los laterales inferiores del panel del Historial.
+- Mis proyectos: seis filas completas visibles; los proyectos siguientes quedan dentro del área desplazable.
+- Miniaturas de fotos y PDF configuradas para mostrar el documento/fotografía completo (object-fit: contain), sin recorte.
+- Fórmulas, cálculos, contadores y barra de progreso no modificados.

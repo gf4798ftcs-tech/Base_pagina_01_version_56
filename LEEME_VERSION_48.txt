@@ -1,0 +1,12 @@
+MI CUADERNO DE CROCHÉ — VERSIÓN 48
+
+Cambios realizados sobre la versión 47:
+1. Contador:
+   - Estado "En / Curso" en dos líneas, a la izquierda de la miniatura.
+   - Miniatura del proyecto ampliada y situada a la derecha, centrada verticalmente.
+   - Eliminada la antigua máscara marrón que sobresalía debajo de la franja del nombre.
+2. Historial de vueltas:
+   - Marco del panel de vueltas cerrado con un borde inferior continuo y esquinas inferiores redondeadas.
+   - Se mantiene el contenido y el desplazamiento de la lista.
+
+No se han modificado la página de inicio, Mis proyectos, cálculos, botones ni otras funcionalidades.

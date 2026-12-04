@@ -1,0 +1,10 @@
+BASE PÁGINA 01 — VERSIÓN 07
+
+Cambios respecto a la versión 06:
+- Se elimina el letter-spacing negativo que comprimía visualmente los caracteres.
+- Se recupera un tamaño de letra más legible para el tipo de punto (13–17 px CSS según pantalla).
+- Se amplía ligeramente el espacio útil del texto y se mantiene un margen a la derecha para la flecha original.
+- El símbolo conserva tamaño propio y no se superpone con el texto.
+- El control ocupa la altura completa de la caja del tipo de punto y centra su contenido verticalmente.
+- Operación se alinea con los límites de la casilla blanca de la ilustración y el texto queda centrado horizontal y verticalmente.
+- No se modifica la imagen de fondo ni la lógica de selección/guardado.

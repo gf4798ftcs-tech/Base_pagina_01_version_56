@@ -1,0 +1,11 @@
+BASE PÁGINA 01 — VERSIÓN 30
+Base: versión 29.
+
+Cambios:
+- Contador: reconstrucción completa de los rótulos Operación, Cantidad y Color del hilo para que no queden cortados.
+- Historial: vuelve la columna Cantidad; el color se muestra junto al nombre del punto.
+- Historial: se guarda la cantidad usada en cada nueva vuelta y se recupera una cantidad aproximada para registros antiguos a partir de la fórmula guardada.
+- Historial: limpieza de las pequeñas barras crema/naranja de los bordes inferiores.
+- Mis proyectos: nueva ilustración inferior completa con ovillos, flor, hojas, madera y ganchillo; se ajusta a un área más compacta sin recortar los extremos.
+- Mis proyectos: la lista conserva su desplazamiento vertical y deja espacio fijo para el botón y la ilustración inferior.
+- No se alteran las fórmulas ni las operaciones de tejido.

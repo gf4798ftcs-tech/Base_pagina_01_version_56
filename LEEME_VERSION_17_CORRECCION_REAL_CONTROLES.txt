@@ -1,0 +1,49 @@
+MI CUADERNO DE CROCHÉ — VERSIÓN 17
+
+Base: versión 16. Esta revisión corrige el diagnóstico de los fallos anteriores.
+
+Problemas encontrados en v16:
+- La regla V28 había ocultado counterBackHome con display:none, visibility:hidden y pointer-events:none.
+  La corrección anterior intentó reactivarlo, pero no restauraba visibility:visible.
+- La zona táctil de d02Complete seguía en top 77.2%, mientras el botón impreso de la imagen
+  counter-design02-clean.png está alrededor del 80.6%. Por tanto, se pulsaba fuera del botón.
+- Las zonas de terminar proyecto e historial también estaban desplazadas hacia arriba.
+
+Cambios:
+1. Flecha de regreso:
+   - Se restaura display, visibility y opacity.
+   - Se mantiene su listener existente, que ejecuta hideDesign02(); showHome().
+   - Se eleva el z-index y se recupera pointer-events.
+
+2. Puntos iniciales y totales:
+   - calc() ahora se calcula explícitamente desde el historial.
+   - Sin vueltas guardadas: iniciales 0; anillo mágico = cantidad introducida.
+   - Con vueltas guardadas: iniciales = total de la última vuelta.
+   - Aumentos: iniciales + cantidad, respetando la distribución uniforme existente.
+   - Disminuciones: iniciales - cantidad, respetando la distribución uniforme existente.
+   - Mantener: conserva el total.
+   - Cadenetas: suma la cantidad.
+   - Los valores dinámicos se fuerzan visibles sobre las tarjetas originales.
+
+3. Terminar vuelta:
+   - Se guarda un registro completo con vuelta, iniciales, total, puntos marcados, contador de vueltas,
+     fórmula, color, operación y tipo de punto.
+   - La siguiente vuelta toma el total guardado como puntos iniciales.
+   - Los contadores actuales de puntos y vueltas vuelven a cero.
+   - Si la fórmula no es válida, se informa en pantalla en vez de fallar silenciosamente.
+
+4. Zonas táctiles:
+   - Terminar vuelta: top 80.6%, alineado con la barra verde real.
+   - Terminar proyecto: top 80.6%, zona derecha independiente.
+   - Historial: top 85.7%, alineado con la pastilla inferior.
+   - No se cambian las funciones +/- de los contadores ni el selector Tipo de punto.
+
+Validación:
+- ZIP íntegro.
+- JavaScript sintácticamente válido.
+- Casos de cálculo comprobados: primera vuelta 0 -> 6; 6 + 6 aumentos -> 12;
+  12 - 6 disminuciones -> 6.
+- Las zonas de pulsación se ajustan a las coordenadas del arte base de 835x1750 px.
+
+IMPORTANTE: publicar todos los archivos de esta carpeta sustituyendo los anteriores.
+Después de publicar, recargar la web para que el nuevo service worker v17 entre en vigor.

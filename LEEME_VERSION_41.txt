@@ -1,0 +1,10 @@
+MI CUADERNO DE CROCHÉ — VERSIÓN 41
+
+Partida de la versión 40.
+- Contador: Historial de vueltas a la izquierda y Guardar a la derecha, en una misma fila inferior.
+- Se ajusta el tono de la esquina inferior izquierda para integrarse con la madera de la base de los ovillos.
+- Mis proyectos: cuatro tarjetas grandes visibles, con fotografía completa, título, estado, puntos, vueltas y tiempo; los siguientes proyectos se consultan deslizando verticalmente.
+- Nuevo proyecto queda debajo de la zona de cuatro tarjetas.
+- Cronómetro acumulativo por proyecto: pausa al guardar, finalizar, pasar a segundo plano y tras cinco minutos sin actividad; se reanuda al abrir el proyecto o al volver a interactuar.
+- El tiempo se muestra en horas y minutos en Mis proyectos y en el historial.
+- Se conservan fórmulas, cálculos, almacenamiento de fotos/documentos y la pantalla de inicio.

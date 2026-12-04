@@ -1,0 +1,6 @@
+VERSIÓN 51 – Ajustes finos del contador
+- Estado del proyecto en tres líneas: «Proyecto / en / curso», desplazado ligeramente a la derecha y con letra más pequeña.
+- Limpieza del resto marrón sobre el rótulo «Cantidad».
+- Esquina inferior izquierda reparada con textura de la madera de la superficie, no con ovillos.
+- Punta de la aguja de crochet de la pantalla principal reparada, eliminando la línea de corte.
+- Se conserva el resto de páginas, distribución y funciones de la versión 50.

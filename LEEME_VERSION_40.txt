@@ -1,0 +1,13 @@
+MI CUADERNO DE CROCHÉ — VERSIÓN 40
+
+Ajustes visuales de esta versión, partiendo íntegramente de la versión 39:
+- Botón Guardar más estrecho, alargado y contenido en la franja marrón.
+- Rótulos Operación, Cantidad y Color del hilo centrados sobre sus controles.
+- Esquina inferior izquierda del contador completada con tono de madera.
+- Historial con panel de vueltas extendido y borde inferior curvo continuo.
+- Mis proyectos con cinco tarjetas grandes visibles, uniformes y desplazamiento vertical para las siguientes.
+- Fotografías completas mediante object-fit: contain; botones de cámara y borrar en columna independiente.
+- Botón Nuevo proyecto desplazado ligeramente hacia abajo.
+
+No se han modificado fórmulas, cálculos, almacenamiento ni lógica funcional del contador.
+La pantalla de inicio se conserva sin cambios.

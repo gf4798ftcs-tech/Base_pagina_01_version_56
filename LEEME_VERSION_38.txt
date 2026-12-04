@@ -1,0 +1,12 @@
+MI CUADERNO DE CROCHÉ — VERSIÓN 38
+Base: versión 37.
+
+Ajustes visuales:
+- Inicio: márgenes laterales de las tarjetas equilibrados; se ha desplazado ligeramente el conjunto de tarjetas para igualar ambos lados.
+- Texto «Mis proyectos» de la portada ligeramente reducido para igualar visualmente el tamaño de los demás títulos.
+- Contador: botón Guardar convertido en una píldora más horizontal y estrecha, contenida en la franja marrón.
+- Contador: relleno cálido de madera en la esquina inferior izquierda.
+- Historial: eliminada por completo la franja inferior repetida de total de puntos, vueltas y tiempo, tanto de la ilustración como del elemento dinámico.
+- Mis proyectos: seis tarjetas de igual altura; las siguientes quedan debajo en la zona desplazable.
+- Fotografías y PDF: miniaturas completas con object-fit: contain, sin recorte.
+No se han modificado fórmulas, cálculos, botones funcionales ni datos de los proyectos.

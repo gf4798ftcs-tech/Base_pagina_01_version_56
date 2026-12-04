@@ -1,0 +1,23 @@
+BASE PÁGINA 01 — VERSIÓN 24
+
+Base: versión 23. Se conserva la lógica de fórmulas, cálculos, vueltas, aumentos, disminuciones, cadenetas y contadores.
+
+Ajustes en la pantalla de contador:
+- Se amplía la casilla visual y funcional de Operación y se reduce Cantidad, manteniendo Color del hilo.
+- Se actualiza la imagen base del contador estirando ligeramente la casilla de Operación y estrechando Cantidad.
+- Se recolocan los controles interactivos para que coincidan con las nuevas casillas.
+- La barra de progreso conserva el carril beige y el degradado por puntos. El relleno cambia su anchura de forma proporcional al contador, y el ancho se aplica con prioridad para anular reglas CSS antiguas.
+- Al terminar una vuelta, complete() reinicia state.counter a 0 y la barra vuelve a quedar vacía. No se modifica ninguna fórmula.
+
+Nueva página Mis proyectos:
+- Se aprovecha la ilustración projects-design02-clean.png ya aprobada.
+- Se sustituyen las zonas de clic invisibles por tarjetas reales, con foto, nombre, estado, vueltas, puntos y progreso.
+- Panel opaco y desplazable que cubre las tarjetas de ejemplo de la ilustración; así no quedan textos de muestra visibles entre las tarjetas reales.
+- Lista desplazable para admitir más de cuatro proyectos.
+- Cada tarjeta abre el proyecto, permite cambiar su foto y eliminarlo con confirmación.
+- El botón Nuevo proyecto abre un formulario propio de la página, con nombre y selección de fotografía.
+- Las fotografías se comprimen a un máximo de 720 px y se guardan en IndexedDB, en un almacén projectPhotos independiente del almacén patterns.
+- La base IndexedDB se actualiza de versión 1 a 2 conservando el almacén patterns existente.
+- Terminar proyecto: tras confirmar y guardar el estado terminado, se abre Mis proyectos.
+- Flecha superior conserva la navegación de vuelta al inicio.
+- Los textos de tarjetas y formulario están centrados y usan marrón, crema, verde y tipografía redondeada coherente con la ilustración.

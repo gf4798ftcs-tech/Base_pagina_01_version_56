@@ -1,0 +1,12 @@
+MI CUADERNO DE CROCHÉ — VERSIÓN 43
+
+Partida de la versión 42. Ajustes de esta versión:
+- Fila inferior del contador rediseñada: Historial de vueltas y Guardar quedan juntos, a la misma altura, con el mismo ancho y una separación visible. Se conserva la acción funcional de ambos botones.
+- Eliminación de la línea/máscara residual sobre el rótulo Cantidad.
+- Esquina inferior izquierda del contador completada con el tono de la madera de los ovillos.
+- Eliminación de las líneas verticales duplicadas a izquierda y derecha del panel del historial.
+- Mis proyectos: cinco tarjetas grandes visibles inicialmente; las demás conservan el mismo tamaño y se consultan desplazando verticalmente.
+- Las tarjetas muestran fotografía completa, nombre, estado, puntos, vueltas y tiempo; los proyectos en curso/guardados aparecen antes que los finalizados (ordenación ya implementada en la lógica de proyectos).
+- Botón Nuevo proyecto desplazado para dejar espacio a las cinco tarjetas.
+
+No se han modificado las fórmulas de crochet ni la lógica de guardado, reanudación o cronómetro.

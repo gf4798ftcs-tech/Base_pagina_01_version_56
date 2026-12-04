@@ -1,0 +1,10 @@
+MI CUADERNO DE CROCHÉ — VERSIÓN 42
+
+Correcciones solicitadas sobre la versión 41:
+- El botón Guardar se retira de la franja marrón del nombre del proyecto.
+- Guardar aparece en la fila inferior, a la derecha de Historial de vueltas, con el mismo tamaño de referencia que Terminar proyecto.
+- Se elimina la máscara superpuesta que tapaba la fila de botones inferiores.
+- Se amplía la zona opaca de los rótulos Operación, Cantidad y Color del hilo para ocultar pequeños restos marrones de la imagen de fondo, sin cambiar la posición de las casillas.
+- Se extiende hacia abajo el panel de vueltas del Historial y se limpia el pseudo-elemento inferior para dejar un único cierre redondeado y cubrir los restos de las esquinas inferiores.
+
+Se conserva la lógica existente de contadores, fórmulas, guardado, proyectos y cronómetro.

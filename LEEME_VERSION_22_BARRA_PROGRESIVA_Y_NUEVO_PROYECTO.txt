@@ -1,0 +1,24 @@
+BASE PÁGINA 01 — VERSIÓN 22
+
+Base: versión 21.
+
+1. Barra progresiva real:
+- Se elimina la doble implementación que se contradecía entre render() y el evento croche:render.
+- Se crea updateD02PointProgress() y se utiliza desde ambos caminos.
+- El carril permanece beige/vacío.
+- El gradiente segmentado se construye con un segmento por punto de la cantidad introducida.
+- El relleno visible se recorta según contador/cantidad; no se colorean segmentos futuros.
+- Ejemplo: cantidad 6, contador 4 => solo se ven los primeros 4 segmentos coloreados; los 2 restantes quedan vacíos/beige.
+- El color de los segmentos va del rosa muy claro al rojo intenso.
+- Se fija clip-path y -webkit-clip-path para compatibilidad con Safari/iOS.
+- Al finalizar el proyecto se muestra la barra completa.
+
+2. Terminar proyecto:
+- El primer toque abre la confirmación existente.
+- No cancela y mantiene el proyecto sin cambios.
+- Sí guarda state.finished=true, actualiza el progreso al 100%, cierra el diálogo y navega al formulario existente de "Nuevo proyecto".
+- El formulario de nuevo proyecto aparece con el campo del nombre vacío y enfocado.
+- El proyecto terminado permanece guardado en la lista de proyectos.
+
+No se cambian las operaciones, los cálculos, los contadores ni el diseño de Tipo de punto.
+Se conserva la barra en su posición y dimensiones de la versión 21.

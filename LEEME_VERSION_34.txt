@@ -1,0 +1,9 @@
+MI CUADERNO DE CROCHÉ — VERSIÓN 34
+Base: versión 33.
+
+Cambios:
+- Se unifica el tamaño de las pantallas Inicio, Contador, Historial y Mis proyectos.
+- En móviles, las páginas mantienen una altura común y ganan algo de anchura.
+- El botón Guardar tiene ahora un tono tostado/crema, como el contador de puntos, y una anchura suficiente para leer la etiqueta completa dentro de la cabecera marrón.
+- Se conserva el comportamiento de Guardar de la versión 33: persiste el proyecto y vuelve a Mis proyectos; al tocar su tarjeta se puede continuar desde el estado guardado.
+- Se conserva intacta la lógica de la barra de colores y todas las fórmulas de tejido de la versión 33.

@@ -1,0 +1,14 @@
+BASE PÁGINA 01 — VERSIÓN 03: SELECTOR REAL VISIBLE Y FUNCIONAL
+
+Se parte del ZIP original adjuntado por la usuaria (versión 01).
+
+Diagnóstico:
+La pantalla que se muestra al usuario es una imagen de fondo dentro de #counterDesign02 .counter-artboard. El selector HTML anterior (#stitchPicker) estaba en la vista de trabajo antigua (#workspace/#roundsView), no dentro de la pantalla ilustrada activa. Además, las reglas de limpieza ocultaban elementos de esa vista. Por eso las modificaciones anteriores al selector antiguo no podían aparecer en el campo vacío de la imagen.
+
+Corrección:
+- Se creó un control HTML real dentro del artboard activo, colocado sobre el campo blanco de “Tipo de punto”.
+- Se creó un menú independiente que se posiciona respecto a la ventana para evitar recortes.
+- Se conecta al mismo estado state.stitch y guarda la selección con saveAll().
+- Se renderizan todos los elementos de SYMBOLS que ya estaban definidos en el proyecto.
+- Símbolo rojo; nombre y abreviatura marrón; tipografía heredada.
+- No se modifica la imagen de fondo ni el resto de los controles.

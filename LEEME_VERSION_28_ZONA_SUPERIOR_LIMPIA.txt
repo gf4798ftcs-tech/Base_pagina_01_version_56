@@ -1,0 +1,24 @@
+MI CUADERNO DE CROCHÉ — DISEÑO 02 FIEL — VERSIÓN 28
+
+Base: versión 25. La versión 26 queda descartada.
+
+Cambio de esta versión:
+- Se ha eliminado el traslado automático de los controles del formulario a la plantilla gráfica.
+- La zona desde la cabecera hasta justo antes del contador grande de puntos queda limpia y vacía.
+- Se ocultan los valores dinámicos superiores y el enlace de regreso de esa zona.
+- Las casillas de tipo de punto, operación, cantidad y color quedan vacías, sin controles interactivos.
+- No se han modificado los controles del contador grande de puntos ni los elementos que aparecen debajo:
+  contador de puntos, contador de vueltas, fórmula, terminar vuelta, terminar proyecto e historial.
+
+La zona superior se reactivará poco a poco, una casilla cada vez, usando la propia casilla de la plantilla.
+
+VERSION 29 — ÚNICO CAMBIO VISUAL:
+- Se ha rehecho únicamente el fondo de la casilla vacía de «Tipo de punto» sobre la imagen base, con esquinas claramente redondeadas.
+- Se ha conservado la flecha decorativa original.
+- No se han añadido controles ni capas interactivas.
+- No se han modificado ninguna otra casilla, zona, botón, enlace ni comportamiento.
+
+VERSION 30 — LIMPIEZA DE BORDES:
+- Se han cubierto con el tono del fondo los restos visibles de la antigua capa rectangular que sobresalían por debajo y por los laterales de la casilla «Tipo de punto».
+- Se conserva la casilla redondeada y la flecha.
+- No se ha modificado ninguna otra zona ni comportamiento.

@@ -1,0 +1,10 @@
+BASE PÁGINA 01 — VERSIÓN 01: DESPLEGABLE DE TIPOS DE PUNTO
+
+Partida: versión 30 — bordes limpios.
+
+ÚNICO CAMBIO:
+- El desplegable utiliza todos los tipos de punto de la lista existente.
+- Cada opción muestra primero el símbolo en rojo y después el nombre con su abreviatura entre paréntesis.
+- Se conserva el selector original y su funcionamiento de selección y guardado.
+- No se añaden controles ni casillas nuevas.
+- No se modifica la casilla cerrada ni ninguna otra zona o función.

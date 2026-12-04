@@ -1,0 +1,11 @@
+BASE PÁGINA 01 — VERSIÓN 05
+
+Se parte de la versión 04.
+
+Diagnóstico y cambios:
+- El selector de tipo de punto está superpuesto sobre una imagen de fondo; el texto se reducía, pero no se había reservado suficiente espacio interior. Se ajustan tamaño, hueco, símbolo y margen derecho para evitar la flecha dibujada en el diseño. Los textos largos se recortan de forma controlada, sin invadir el icono.
+- Se crea el selector interactivo de OPERACIÓN sobre el campo dibujado en la imagen, con las opciones Mantener, Aumentos, Disminuciones y Cadenetas.
+- La selección de operación actualiza state.operation, reinicia el contador, guarda y recalcula la pantalla.
+- Se conserva la flecha original dibujada en el fondo; no se añade una segunda flecha.
+- El selector de punto sigue sincronizado con state.stitch.
+- No se cambia la imagen base ni el resto de controles.

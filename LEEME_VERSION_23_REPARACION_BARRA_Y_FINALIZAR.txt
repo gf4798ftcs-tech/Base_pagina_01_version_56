@@ -1,0 +1,23 @@
+BASE PÁGINA 01 — VERSIÓN 23
+
+Base: versión 22.
+
+Reparación de barra:
+- Se elimina clip-path / webkit-clip-path como mecanismo de progreso.
+- El propio relleno cambia de anchura: width = contador / cantidad.
+- El degradado sigue definido para el ancho completo de la barra mediante background-size = 100 / ratio.
+- Así, con cantidad 6 y contador 4, el relleno mide 66,67% y muestra los cuatro primeros segmentos del degradado; el resto del carril permanece beige.
+- El carril permanece en la posición fina de la versión 21: left 5.25%, top 63.45%, width 89.35%, height 1.55%.
+- Se mantiene una sola función updateD02PointProgress para el render normal y el evento de actualización.
+
+Reparación de Finalizar proyecto:
+- Se elimina la duplicidad de listeners de la página HTML.
+- Un único bloque en app.js escucha el botón ilustrado y las acciones Sí/No.
+- El área táctil se amplía para cubrir el botón dibujado de la bandera y se eleva por encima de los controles transparentes.
+- Primer toque: abre el diálogo.
+- No: cierra el diálogo sin finalizar.
+- Sí: guarda state.finished=true, actualiza el 100% y muestra el formulario de Nuevo proyecto.
+- Se permite volver a mostrar el formulario aunque el proyecto ya estuviera marcado como finalizado.
+- El proyecto terminado permanece guardado.
+
+No se modifica el resto de la interfaz, cálculos, selectores, contadores ni historial.

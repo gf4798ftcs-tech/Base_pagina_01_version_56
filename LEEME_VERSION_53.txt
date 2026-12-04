@@ -1,0 +1,9 @@
+VERSIÓN 53 – Correcciones de la pantalla de contador
+
+- Estado del proyecto en tres líneas: «Proyecto / en / curso», con tipografía reducida y desplazado a la derecha, antes de la miniatura.
+- Eliminadas las pseudo-etiquetas y máscaras superpuestas sobre «Cantidad»; se conserva el rótulo original de la ilustración.
+- Desactivado el parche artificial de la esquina inferior izquierda para dejar la madera de la ilustración original.
+- Reglas finales de posición y tamaño de la miniatura y del estado aplicadas después de las reglas antiguas, para evitar que se contradigan.
+- Se conservan las pantallas, controles, cálculos y funciones de la versión 52.
+
+Nota sobre escritorio y móvil: las fotografías de proyecto se guardan en IndexedDB del navegador/dispositivo. Por ello, una foto guardada en el iPhone no aparece automáticamente en el ordenador; requiere sincronización remota, que no se ha añadido en esta versión.

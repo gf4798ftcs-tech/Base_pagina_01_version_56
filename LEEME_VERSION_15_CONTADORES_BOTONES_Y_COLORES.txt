@@ -1,0 +1,25 @@
+BASE PÁGINA 01 — VERSIÓN 15
+
+Base: versión 14.
+
+Cambios visuales:
+- Contador de puntos: elimina fondo, borde, contorno y sombra del elemento numérico.
+- Contador de vueltas: elimina fondo, borde, contorno y sombra del número.
+- Cifra del contador de vueltas elevada ligeramente (top 67.2%) para centrarla entre los botones.
+
+Selector Color del hilo:
+- "Otros" aparece primero.
+- Los demás colores se ordenan alfabéticamente con ordenación española.
+- Se conserva el mismo selector, paleta, colores, estado y lógica de selección.
+
+Zonas de interacción:
+- "Terminar vuelta y abrir la siguiente": zona transparente alineada con la barra verde, acortada para no invadir el botón pequeño de terminar proyecto.
+- "Terminar proyecto": zona de pulsación independiente alineada con el botón pequeño de la barra verde.
+- "Historial de vueltas": zona de pulsación independiente alineada con el botón de historial.
+- Se elevan las zonas por encima de la ilustración y se mantienen transparentes visualmente.
+
+IMPORTANTE:
+- No se modifican las funciones point(), round(), complete(), finishProject() ni sus cálculos.
+- No se modifica la fórmula de aumentos/disminuciones.
+- Se mantienen los manejadores existentes de los tres botones; esta versión corrige y refuerza sus áreas de pulsación.
+- Se conserva íntegra la página de historial y su navegación.

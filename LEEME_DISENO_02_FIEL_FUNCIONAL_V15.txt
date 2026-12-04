@@ -1,0 +1,10 @@
+MI CUADERNO DE CROCHÉ · DISEÑO 02 FIEL · VERSIÓN 15
+
+Corrección puntual de las tres superficies que seguían duplicándose en la captura:
+- Título «Vuelta»: se elimina el fondo y el borde del texto dinámico. Se conserva el encabezado marrón que ya forma parte de la imagen de diseño.
+- Selector «Tipo de punto»: se fuerza el control original a ser transparente, sin fondo, borde, sombra ni pseudo-elementos. Se conserva el selector original y su funcionamiento.
+- Contador de vueltas: el número dinámico queda sin fondo, borde ni sombra; se conserva el recuadro que ya forma parte de la imagen.
+
+No se han modificado las fórmulas, los listeners, los botones ni los controles de operación, cantidad y color. La caché del service worker se ha actualizado a v15.
+
+Instalación: publicar el contenido de esta carpeta en la raíz del sitio, sustituyendo la versión anterior.

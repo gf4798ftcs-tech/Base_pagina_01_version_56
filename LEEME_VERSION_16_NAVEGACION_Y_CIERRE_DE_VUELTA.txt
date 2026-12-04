@@ -1,0 +1,32 @@
+BASE PÁGINA 01 — VERSIÓN 16
+
+Base: versión 15.
+
+1. Flecha superior izquierda:
+- Se mantiene el manejador existente counterBackHome -> hideDesign02(); showHome().
+- Se refuerza el área táctil transparente encima de la ilustración, alineada con la flecha.
+- Vuelve a la pantalla de inicio sin borrar ni reiniciar el proyecto.
+
+2. Puntos iniciales y totales:
+- Primera vuelta sin historial: iniciales = 0.
+- Primera vuelta / anillo mágico: totales = cantidad indicada.
+- Vueltas posteriores: iniciales = total de la última vuelta guardada.
+- Aumentos: totales = iniciales + cantidad.
+- Disminuciones: totales = iniciales - cantidad.
+- Mantener: conserva los puntos iniciales.
+- Cadenetas: suma la cantidad indicada.
+- Se conserva la condición de distribución uniforme de la fórmula de aumentos y disminuciones que ya existía.
+
+3. Terminar vuelta y abrir la siguiente:
+- Comprueba que la operación actual tenga un cálculo válido.
+- Guarda en history: número de vuelta, iniciales, total, puntos marcados, contador de vueltas,
+  operación, tipo de punto, color y fórmula.
+- Abre la siguiente vuelta.
+- El contador grande de puntos tejidos vuelve a 0.
+- El contador pequeño de vueltas vuelve a 0.
+- Los puntos iniciales de la nueva vuelta pasan a ser los totales de la vuelta que acaba de guardarse.
+- Actualiza y persiste el historial y los marcadores.
+
+No se han modificado los botones +/- ni la lógica de color ni el selector Tipo de punto.
+Se conserva la navegación al historial y la acción Terminar proyecto de la versión 15.
+Se renueva la caché del service worker.

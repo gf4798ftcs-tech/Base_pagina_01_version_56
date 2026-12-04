@@ -1,0 +1,8 @@
+BASE PÁGINA 01 — VERSIÓN 14
+
+Ajuste técnico respecto a la versión 13:
+- Se corrige la especificidad CSS de los tres indicadores superiores.
+- Una regla heredada con dos selectores ID los ocultaba mediante display:none!important.
+- Los nuevos selectores incluyen el contenedor artboard y el ID del indicador, superando la especificidad anterior.
+- Vueltas hechas se centra en su ventana clara (más a la derecha para coincidir con el hueco de la tarjeta).
+- Se conserva el resto de la lógica y los cambios de la versión 13.

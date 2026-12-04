@@ -1,0 +1,9 @@
+VERSION 50 — ajuste de icono y tarjeta de estado del contador
+
+Cambios realizados sobre la versión 49:
+- Se ha sustituido el icono de Puntos tejidos por una ilustración de aguja de crochet con la punta corregida.
+- Se ha limpiado del fondo del diseño la ilustración antigua para evitar que se vea un segundo dibujo verde por debajo.
+- Se ha eliminado el fondo rosa superpuesto de la zona «En curso»; queda únicamente el texto en dos líneas, con tamaño equivalente al rótulo «Puntos tejidos».
+- Se ha desplazado la miniatura del proyecto hacia la derecha y se ha ampliado, manteniéndola dentro de la tarjeta.
+- Se vuelve a cubrir la antigua etiqueta verde «En curso» del encabezado marrón.
+No se han modificado otras páginas ni funcionalidades.

@@ -1,0 +1,7 @@
+MI CUADERNO DE CROCHÉ — DISEÑO 02 FIEL — VERSIÓN 16
+
+Ajuste puntual respecto a v15:
+- Selector de tipo de punto: se mantiene el selector original y su funcionamiento; se neutralizan fondos, bordes, sombras y pseudoelementos heredados que podían aparentar una segunda casilla.
+- Contador de vueltas: el número dinámico se mantiene como texto transparente sobre el diseño original; se eliminan fondos, bordes, sombras y pseudoelementos de cualquier estilo heredado.
+- Se ocultan restos de antiguos valores visuales duplicados de punto, operación, cantidad, color e icono. No se modifican los controles funcionales ni la lógica de la aplicación.
+- Se conserva el resto del diseño, las fórmulas, los botones y las páginas de la versión 15.

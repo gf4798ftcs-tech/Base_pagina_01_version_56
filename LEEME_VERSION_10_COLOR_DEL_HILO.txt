@@ -1,0 +1,24 @@
+BASE PÁGINA 01 — VERSIÓN 10: COLOR DEL HILO
+
+Base: versión 09 aprobada.
+
+Se preservan sin cambios los controles aprobados:
+- Tipo de punto.
+- Operación.
+- Cantidad.
+
+Cambios nuevos:
+1. Color del hilo:
+   - La casilla deja el naranja original del arte base y adopta el mismo tono claro que la casilla Cantidad.
+   - Se crea un desplegable con todos los colores de la paleta actual y la opción Otros.
+   - Al elegir un color, la casilla se rellena con ese color y muestra su nombre.
+   - La flecha se dibuja como parte del nuevo control.
+
+2. Otros:
+   - Al elegir Otros aparece un panel debajo del selector, sobre las tres marcas decorativas inferiores.
+   - Acciones: Abrir cámara, Fototeca, Hacer foto y Seleccionar archivo.
+   - Las imágenes pasan al selector de muestra de color existente, donde se puede elegir la zona del hilo.
+   - Al confirmar, el color personalizado se guarda como hexadecimal y la casilla toma ese color.
+
+3. Se mantiene la sincronización con el estado del proyecto y el historial de colores.
+4. Se renueva la caché del service worker.

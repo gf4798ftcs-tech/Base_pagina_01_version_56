@@ -1,0 +1,15 @@
+BASE PÁGINA 01 — VERSIÓN 21
+
+Base: versión 20, que conserva el contador limitado a la cantidad escrita.
+
+Único cambio funcional/visual: barra de progreso de puntos.
+- La capa estaba en top 66.72%, por eso se desplazaba hacia abajo y tapaba el contador de vueltas.
+- Se recoloca en top 63.45%, sobre la barra original de la ilustración.
+- Recupera el tamaño fino de 1.55% de la altura del artboard y conserva el ancho 89.35%.
+- El fondo beige cubre el tramo rojo decorativo impreso en la imagen base.
+- El relleno mantiene el ancho completo y se revela mediante clip-path según contador/cantidad.
+- Se genera un degradado por segmentos, uno por cada punto introducido.
+  Ejemplo cantidad 2: primer medio en rosa claro y segundo medio en rojo.
+  Ejemplo cantidad 4: cuatro segmentos iguales, progresando desde rosa muy claro hasta rojo.
+- Cada pulsación revela un segmento adicional; al alcanzar la cantidad se muestra toda la barra.
+- No se cambia el cálculo de puntos, el límite del contador, la posición de los botones ni el selector de punto, operación o color.

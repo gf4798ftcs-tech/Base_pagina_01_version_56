@@ -1,0 +1,9 @@
+MI CUADERNO DE CROCHÉ — VERSIÓN 49
+
+Cambios realizados sobre la versión 48, únicamente en el contador:
+1. Eliminada visualmente la antigua pestaña verde «En curso» del encabezado marrón.
+2. Estado «En / Curso» colocado en dos líneas a la izquierda de la miniatura, con tipografía equivalente a las etiquetas de las métricas superiores.
+3. Miniatura del proyecto desplazada a la derecha y ampliada, manteniéndose dentro de la tarjeta rosa.
+4. Añadido el icono completo de «Puntos tejidos» con la aguja de crochet visible.
+
+Se conservan los cambios del marco del historial de vueltas y todo el resto de la aplicación.

@@ -1,0 +1,8 @@
+VERSIÓN 52 – Corrección final del contador
+
+Cambios realizados únicamente en «Contador de puntadas y vueltas»:
+- Estado en tres líneas: «Proyecto / en / curso», con letra más pequeña, sin recuadro y desplazado ligeramente a la derecha.
+- Limpieza ampliada sobre «Cantidad» para eliminar los restos marrones, sin mover la casilla.
+- Eliminado el parche cuadrado de la esquina inferior izquierda. Se conserva el borde original de la tabla, sin añadir esquinas artificiales.
+
+Se parte de la versión 51. La página «Mis proyectos» y las demás pantallas y funciones se mantienen sin cambios.

@@ -1,0 +1,13 @@
+BASE PÁGINA 01 — VERSIÓN 26
+Base: versión 25 aprobada por la usuaria.
+
+Cambios:
+- La foto de cada proyecto ocupa el 35% del área de contenido de la tarjeta, con imagen cuadrada, sin salir de la tarjeta.
+- El texto ocupa el espacio restante y mantiene sus tamaños/estilo.
+- El selector acepta fotos y documentos habituales (PDF, Word, Excel, PowerPoint, texto, ZIP, etc.).
+- Los archivos no fotográficos se muestran en el mismo recuadro con icono, extensión y nombre como previsualización.
+- Las fotografías conservan su vista previa y compresión.
+- Los archivos originales mantienen nombre y tipo MIME en el almacenamiento.
+- La decoración inferior (ovillos, ganchillo, flor y estante) se ha separado de la imagen base y se ancla al borde inferior de la página completa.
+- Se han eliminado los dos bordes negros de las esquinas inferiores.
+- Se conserva la lógica y los cálculos de la versión 25.

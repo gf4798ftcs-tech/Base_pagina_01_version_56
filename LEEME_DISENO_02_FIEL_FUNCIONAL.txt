@@ -1,0 +1,16 @@
+MI CUADERNO DE CROCHÉ — DISEÑO 02 FIEL · VERSIÓN 07
+
+Cambios de esta versión:
+- Limpiado el texto y la X impresos en la ilustración del selector de tipo de punto. Se conserva el selector funcional y el símbolo dinámico.
+- El recuadro de color del hilo cambia al color seleccionado y ajusta el color del texto para mantener el contraste.
+- Al seleccionar «Otros» aparece un segundo botón de cámara/fotografía debajo del selector.
+- Al pulsar ese botón se abre el selector nativo de iOS mediante un input de imagen sin atributo capture, para ofrecer Fototeca, Hacer foto y Seleccionar archivo.
+- Tras elegir una imagen se abre el selector de recorte; se analiza únicamente el área marcada y el color extraído se aplica al recuadro.
+
+Validaciones técnicas:
+- app.js comprobado con node --check.
+- IDs del documento comprobados para evitar duplicados.
+
+Pendiente de validar en el iPhone:
+- Confirmar que iOS muestra las tres opciones al tocar el botón de cámara.
+- Confirmar que el recorte, la extracción y la actualización visual del color funcionan en Safari.

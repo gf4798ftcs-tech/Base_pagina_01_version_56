@@ -1,0 +1,12 @@
+DISEÑO 02 FIEL · VERSIÓN 13
+
+Esta versión parte de la versión 12.
+
+Ajustes realizados únicamente en la zona de controles del contador:
+- Se mantiene el selector original de tipo de punto, con el icono y el texto centrados verticalmente y alineados a la izquierda.
+- Se mantienen los controles originales de operación, cantidad y color; no se crean réplicas visuales.
+- El acceso a fotografía utiliza el campo original customColor, aparece únicamente al seleccionar «Otros» y queda dentro del área de las rayitas decorativas.
+- Al abrir el menú de tipo de punto, el acceso a fotografía queda oculto detrás del menú para no invadir sus opciones.
+- Se actualiza el identificador de caché del service worker para evitar que el iPhone siga mostrando archivos antiguos.
+
+No se han modificado fórmulas, contadores, historial ni acciones de terminar vuelta.

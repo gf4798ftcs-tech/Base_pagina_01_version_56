@@ -1,0 +1,29 @@
+BASE PÁGINA 01 — VERSIÓN 20
+
+Base: versión 19.
+
+1. Límite del contador:
+- El contador grande ahora tiene como máximo la cantidad escrita en la casilla Cantidad.
+- Ejemplo: cantidad 2 -> solo permite 0, 1, 2; el botón + se desactiva en 2.
+- Cantidad 6 -> solo permite 0 a 6.
+- El botón - no permite bajar de cero.
+- Se limita también el valor persistido si cambia la cantidad.
+- El denominador de la fracción del contador pasa a ser la cantidad introducida.
+- Los cálculos de puntos iniciales y puntos totales se mantienen separados:
+  aumentos suman cantidad, disminuciones restan cantidad y cadenetas suman cantidad.
+- La barra de progreso de la vuelta representa contador / cantidad y transita del rojo claro al rojo oscuro.
+
+2. Barra de progreso:
+- Alineada sobre la barra impresa original de la ilustración, usando sus coordenadas reales aproximadas en 835x1750.
+- Tamaño reducido: x=5.25%, y=66.72%, ancho=89.35%, alto=2.92%.
+- No debe invadir la imagen del contador de vueltas ni dejar el tramo rojo fijo original visible.
+- Fondo beige y relleno rojo variable con transición.
+
+3. Terminar proyecto:
+- Se corrige el área táctil transparente para que cubra el botón pequeño de "Terminar proyecto" en la posición de la imagen base.
+- Listener de captura, preventDefault y stopPropagation para que el toque llegue al botón.
+- Los botones Sí y No del diálogo reciben eventos en captura para evitar interferencias.
+- Sí guarda proyecto terminado y 100%; No cierra el diálogo sin cambiar el proyecto.
+
+No se modifica el diseño de las pestañas de tipo de punto, operación, cantidad o color del hilo.
+No se modifica el historial ni la lógica de finalizar vuelta.

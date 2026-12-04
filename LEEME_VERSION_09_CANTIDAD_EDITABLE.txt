@@ -1,0 +1,13 @@
+BASE PÁGINA 01 — VERSIÓN 09
+
+Base: versión 08. Se conserva sin cambios el selector de Tipo de punto.
+
+Cambios:
+- Operación: desplaza ligeramente el texto a la izquierda para dejar separación con la flecha original.
+- Cantidad: campo editable real centrado dentro de la casilla.
+- El campo usa teclado numérico en móvil y no tiene flechas de incremento/decremento.
+- Solo admite cifras.
+- Está conectado a state.quantity, utilizado por el cálculo actual.
+- Guarda el valor y actualiza el cálculo al escribir.
+- Sincroniza el valor guardado al renderizar, sin interrumpir la escritura.
+No se modifica el arte base ni los estilos/posición del selector Tipo de punto.

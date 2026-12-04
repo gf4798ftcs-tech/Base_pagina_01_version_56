@@ -1,0 +1,15 @@
+BASE PÁGINA 01 — VERSIÓN 29
+Base exclusiva: versión 28.
+
+Correcciones:
+- Contador: se limpian del arte base los bordes antiguos y rayas entre operación, cantidad y color.
+- Los tres controles reciben fondos propios y quedan alineados verticalmente; el selector de color ya no conserva el borde naranja.
+- Mis proyectos: fotos y miniaturas PDF quedan contenidas en su casilla, sin desbordarse ni enseñar restos inferiores.
+- Mis proyectos: el botón Nuevo proyecto se ha ampliado, se ha movido justo encima de la ilustración inferior y ahora es un control visual real.
+- Mis proyectos: el arte inferior se muestra completo, anclado al pie de la pantalla.
+- Historial: se limpia la cabecera estática de muestra para evitar que se superpongan nombres, estados y porcentajes.
+- Historial: cabecera estrictamente vinculada al proyecto activo; si no hay proyecto activo, no se muestran datos de otra ficha.
+- Historial: cabecera de tabla dibujada dinámicamente con la columna Color del hilo.
+- Historial: tabla y totales ocupan la altura de la pantalla; la franja de totales queda abajo.
+- Historial: los valores se alinean debajo de los títulos y se eliminan adornos/rayitas residuales de los laterales.
+- No se modifican las fórmulas, cálculos, ni la acción de finalizar proyecto.

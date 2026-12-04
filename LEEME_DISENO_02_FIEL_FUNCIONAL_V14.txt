@@ -1,0 +1,11 @@
+MI CUADERNO DE CROCHÉ · DISEÑO 02 FIEL · VERSIÓN 14
+
+Corrección estructural de controles:
+- Se conserva un único conjunto de controles originales: selector de punto, operación, cantidad y color.
+- Se elimina del renderizado cualquier sincronización con campos auxiliares duplicados del Diseño 02.
+- Los controles originales se trasladan una sola vez al área ilustrada y conservan sus IDs y listeners.
+- El selector de punto mantiene su menú propio y el icono/nombre centrados verticalmente.
+- La cámara usa el campo original customColor y queda oculta mientras el menú de puntos está abierto.
+- No se modifican las fórmulas, los contadores ni el flujo de finalización de vuelta.
+
+Instalación: publicar el CONTENIDO de esta carpeta en la raíz del sitio, sustituyendo la versión anterior. La caché del service worker tiene una clave nueva.

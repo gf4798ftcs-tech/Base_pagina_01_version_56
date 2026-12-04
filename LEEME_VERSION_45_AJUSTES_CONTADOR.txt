@@ -1,0 +1,15 @@
+VERSIÓN 45 — AJUSTES EXCLUSIVOS DEL CONTADOR DE PUNTADAS Y VUELTAS
+
+Base: versión 44 aprobada.
+La página «Mis proyectos» queda intacta y no se ha modificado su diseño ni su distribución.
+
+Cambios:
+1. Limpieza del pequeño resto marrón sobre la etiqueta «Cantidad», cubriendo el artefacto y redibujando el rótulo centrado.
+2. Reparación de la esquina inferior izquierda con una muestra de textura tomada de la propia madera de la ilustración del contador.
+3. La zona del icono circular de «Progreso» muestra ahora la miniatura del proyecto activo, tanto si procede de una imagen como de un PDF. Si el proyecto no tiene miniatura, se conserva el icono original.
+4. Refuerzo de la acción «Guardar»: pausa el contador de tiempo, guarda el estado del proyecto, lo marca como «Guardado» y abre «Mis proyectos». Desde allí se puede volver a abrir para continuar.
+
+Comprobación técnica:
+- app.js supera la comprobación de sintaxis de Node.js.
+- Los cambios visuales están limitados a #counterDesign02.
+- No se han modificado los estilos ni el comportamiento de «Mis proyectos».

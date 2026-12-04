@@ -1,0 +1,11 @@
+MI CUADERNO DE CROCHÉ — VERSIÓN 44
+
+Base: versión 43.
+
+Únicos cambios en la página «Mis proyectos»:
+- Las cinco tarjetas visibles inicialmente aumentan proporcionalmente un poco de tamaño.
+- El espacio de la lista crece manteniendo cinco tarjetas completas y desplazamiento vertical para los proyectos restantes.
+- El botón «Nuevo proyecto» baja ligeramente para conservar la separación bajo las tarjetas.
+- El marco de fotografía de cada proyecto pasa a ser cuadrado; la imagen se mantiene completa mediante object-fit: contain.
+
+No se modifica ninguna otra página, fórmula, contador, historial, guardado, cronómetro ni funcionalidad.

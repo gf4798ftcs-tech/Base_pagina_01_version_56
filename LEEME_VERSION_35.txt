@@ -1,0 +1,11 @@
+MI CUADERNO DE CROCHÉ — VERSIÓN 35
+Base: versión 34.
+
+Ajustes:
+- Inicio y Contador ampliados ligeramente a izquierda y derecha, conservando el ajuste vertical.
+- Botón Guardar más estrecho, contenido dentro de la franja marrón y con acabado crema tostado como el contador de puntos.
+- Eliminados visualmente los pequeños restos oscuros de las esquinas inferiores del contador mediante máscaras del mismo fondo.
+- Mis proyectos ampliada en altura para ocupar el espacio vertical de la pantalla; la decoración inferior queda anclada al borde inferior.
+- Orden de proyectos: primero los que están en curso o guardados; después los finalizados.
+
+Se conserva la lógica de fórmulas, contadores, barra de progreso, guardado y reapertura de proyectos.

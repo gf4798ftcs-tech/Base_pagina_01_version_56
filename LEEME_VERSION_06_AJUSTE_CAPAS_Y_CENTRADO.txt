@@ -1,0 +1,15 @@
+BASE PÁGINA 01 — VERSIÓN 06
+
+Correcciones realizadas sobre la versión 05:
+1. Tipo de punto:
+   - El control queda en una única capa HTML por encima del campo dibujado en la imagen.
+   - Se reduce ligeramente la tipografía y el símbolo para que quepan también nombres largos.
+   - Se reserva el margen derecho para la flecha que ya está dibujada en el fondo.
+   - Se elimina el recorte con puntos suspensivos para evitar que parezca que faltan letras; el texto conserva una línea.
+2. Operación:
+   - El control se mueve al interior de la casilla blanca de Operación.
+   - Se centra vertical y horizontalmente en esa casilla.
+   - No queda sobre el rótulo “Operación”.
+3. Se mantiene la lógica de selección y guardado de ambos desplegables.
+4. Se renueva la caché del service worker.
+No se modifica el arte base ni otros controles.

@@ -1,0 +1,22 @@
+BASE PÁGINA 01 — VERSIÓN 25
+Base exclusiva: versión 24.
+
+Cambios:
+1. Texto descriptivo de la vuelta:
+- Primera vuelta: (cantidad + abreviatura del punto en un anillo mágico).
+- Aumentos: si se puede expresar en repeticiones uniformes, muestra (n puntos/abreviatura + 1 aumento) × cantidad; cuando no hay puntos base, muestra cantidad de aumentos.
+- Disminuciones: si se puede expresar en repeticiones uniformes, muestra (n puntos/abreviatura + 1 disminución) × cantidad; cuando no hay puntos base, muestra cantidad de disminuciones.
+- Cadenetas: muestra la cantidad de cadenetas.
+- Se conserva sin cambios la aritmética de los totales, iniciales, validez, contadores y cierre de vuelta. Solo cambia el texto descriptivo dist.
+
+2. Nombre del proyecto:
+- En la franja marrón superior del contador, el texto que antes mostraba la vuelta ahora muestra el nombre del proyecto actual en mayúsculas.
+- Se conserva el indicador verde «En curso».
+- Se mantiene centrado, en tono crema y tipografía del diseño, con recorte elegante si el nombre es largo.
+
+3. Mis proyectos:
+- El hueco de fotografía de las tarjetas pasa a ser cuadrado.
+- Los selectores de archivo aceptan imágenes y PDF.
+- El diálogo de nuevo proyecto permite elegir foto o PDF.
+- Los PDF se representan mediante una ficha/icono PDF en el espacio cuadrado.
+- Las fotos siguen mostrándose como imagen y mantienen su almacenamiento en IndexedDB.

@@ -1,0 +1,11 @@
+MI CUADERNO DE CROCHÉ · DISEÑO 02 FIEL · VERSIÓN 12
+
+Corrección estructural de controles duplicados.
+
+- Se han eliminado los controles duplicados d02Stitch/d02Operation/d02Quantity/d02Color y sus textos superpuestos.
+- Se utilizan exclusivamente los controles originales: stitchPicker, operationSelect, quantity y yarnColor.
+- Se conservan los listeners y el estado de la aplicación para mantener el cálculo y la selección.
+- El botón de cámara aparece en el espacio de las marcas decorativas cuando se selecciona «Otros» y utiliza el selector de archivo original, con las opciones nativas del iPhone.
+- No se han modificado las fórmulas, los contadores ni el flujo de terminar vuelta/historial.
+
+Para publicar: sustituye los archivos del sitio por el contenido de esta carpeta, manteniendo juntos index.html, app.js, imágenes, manifest y sw.js.

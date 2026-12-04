@@ -1,0 +1,31 @@
+BASE PÁGINA 01 — VERSIÓN 12
+
+Base: versión 11.
+
+Se preserva el selector de Tipo de punto sin ningún cambio de CSS, HTML o JavaScript.
+
+Cambios:
+1. Puntos iniciales y puntos totales:
+   - En un proyecto nuevo o todavía en la primera vuelta, Puntos iniciales muestra 0.
+   - Puntos totales se calcula a partir de la cantidad configurada para el anillo mágico.
+   - Al terminar una vuelta, state.initial recibe el total de esa vuelta; la vuelta siguiente
+     parte automáticamente de ese valor.
+   - Los valores se bajan y se centran horizontal y verticalmente en las tarjetas, bajo sus rótulos.
+   - Aumentos suman, disminuciones restan, Mantener conserva y Cadenetas suman, según calc().
+
+2. Métricas superiores:
+   - Vueltas hechas = número de vueltas guardadas en el historial.
+   - Puntos tejidos = suma de puntos de las vueltas terminadas + puntos marcados en el contador
+     de la vuelta actual.
+   - Progreso = vueltas terminadas / (vueltas terminadas + la vuelta actual), expresado en %.
+     Si el proyecto se marca como terminado, muestra 100%.
+     Es una estimación basada en las vueltas registradas, porque no existe un objetivo total
+     de vueltas definido para cada proyecto.
+   - Se colocan las cifras centradas dentro de los recuadros vacíos de las tres tarjetas superiores.
+
+3. Operación, Cantidad y Color del hilo:
+   - Las tres casillas comparten altura y tamaño de letra.
+   - Operación se desplaza un poco a la izquierda para que la flecha no pise la última letra.
+   - Se conserva la selección y la lógica de los tres controles.
+
+No se modifica el arte base ni el selector aprobado de Tipo de punto.

@@ -1,0 +1,27 @@
+BASE PÁGINA 01 — VERSIÓN 19
+
+Base: versión 18.
+
+Corrección de cálculos según el vídeo:
+- Aumentos: total = puntos iniciales + cantidad. Ya no exige que los puntos iniciales sean divisibles por la cantidad.
+- Disminuciones: total = puntos iniciales - cantidad. Ya no exige divisibilidad; impide únicamente cantidad 0 o una resta superior a los puntos iniciales.
+- Cadenetas: total = puntos iniciales + cantidad.
+- Primera vuelta: iniciales 0 y total igual a la cantidad del anillo mágico.
+- El contador grande de puntos empieza en 0, suma/resta de uno en uno y se limita al total calculado de la vuelta.
+- La raya desaparece en operaciones válidas; el total se muestra numéricamente.
+- El texto de distribución muestra una operación aritmética directa y comprensible.
+
+Finalizar proyecto:
+- Se reemplaza confirm() nativo por un diálogo propio con botones explícitos "Sí" y "No".
+- No cierra ni cambia nada al elegir No.
+- Sí guarda state.finished=true y actualiza el indicador de progreso al 100%.
+- La barra de progreso de la vuelta también se llena al 100% al finalizar el proyecto.
+
+Barra de progreso:
+- El arte original contiene un tramo rojo decorativo fijo. El overlay anterior era demasiado pequeño y dejaba visible ese tramo.
+- Se amplía la capa para cubrir la barra completa impresa: left 5.2%, top 63.75%, width 89.6%, height 3.25%.
+- El relleno real se calcula como contador actual / total calculado.
+- Color interpolado de #ffcdcd a #be1826.
+- El relleno empieza en 0 y llega al extremo derecho al completar todos los puntos.
+
+No se modifican los selectores de tipo de punto ni color del hilo, los contadores de vueltas, el historial ni las funciones de cierre de vuelta.

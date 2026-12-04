@@ -1,0 +1,46 @@
+BASE PÁGINA 01 — VERSIÓN 13
+
+Base: versión 12.
+
+Se conserva el selector Tipo de punto sin tocar su HTML, CSS ni funcionamiento.
+
+Correcciones:
+1. Primera vuelta:
+   - La primera vuelta se determina por la ausencia de vueltas en el historial, no por state.round.
+   - Puntos iniciales parte siempre de 0 si no hay vueltas guardadas.
+   - Puntos totales del anillo mágico es exactamente la cantidad introducida.
+   - En vueltas siguientes, los puntos iniciales se toman del total de la última vuelta guardada.
+   - El número de vuelta se sincroniza con el historial.
+
+2. Fórmulas:
+   - Anillo mágico: total = cantidad.
+   - Aumentos: total = puntos iniciales + cantidad; distribución uniforme si iniciales % cantidad = 0.
+     Fórmula: ((iniciales / cantidad) - 1) pb + 1 aumento, repetido cantidad de veces.
+   - Disminuciones: total = puntos iniciales - cantidad; requiere división uniforme y al menos
+     dos puntos iniciales por disminución.
+     Fórmula: ((iniciales / cantidad) - 2) pb + 1 disminución, repetido cantidad de veces.
+   - Mantener: total = puntos iniciales.
+   - Cadenetas: total = puntos iniciales + cantidad.
+
+3. Contador de puntos:
+   - Los botones - y + tienen áreas táctiles explícitas sobre los botones verdes de la imagen.
+   - Funcionan incluso cuando la distribución todavía no es válida.
+   - Cuando la fórmula es válida, el contador no supera los puntos totales.
+   - El contador no baja de cero y guarda cada cambio.
+
+4. Indicadores:
+   - Vueltas hechas = número de vueltas guardadas.
+   - Puntos tejidos = suma de los totales de las vueltas guardadas + puntos marcados en la vuelta actual.
+   - Progreso real = (vueltas completas + fracción de la vuelta actual) / vueltas totales previstas.
+   - Como el patrón no contiene un número total de vueltas estructurado, se configura tocando el marcador
+     de Progreso e introduciendo el total de vueltas del patrón.
+   - Si no se ha indicado ese total, el marcador muestra —% en vez de inventar un porcentaje.
+   - Al terminar el proyecto muestra 100%.
+
+5. Diseño:
+   - Se colocan las tres métricas dentro de las ventanas claras de la imagen.
+   - Se mantienen centrados los puntos iniciales y totales.
+   - Se reduce ligeramente y se iguala el tamaño de letra de Operación, Cantidad y Color del hilo.
+   - Operación reserva más espacio para la flecha.
+
+Se renueva la caché del service worker.

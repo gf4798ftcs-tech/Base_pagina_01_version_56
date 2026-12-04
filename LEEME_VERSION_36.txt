@@ -1,0 +1,13 @@
+MI CUADERNO DE CROCHÉ — VERSIÓN 36
+Base: versión 35.
+
+Cambios:
+- Misma anchura horizontal para Inicio, Contador, Historial y Mis proyectos.
+- Limpieza de los pequeños artefactos negros en las esquinas inferiores de las imágenes de Inicio y Contador.
+- Borde inferior del contador reforzado.
+- Botón Guardar reducido para que quede mejor contenido en la franja marrón; conserva el color crema tostado.
+- Historial: el color del hilo aparece únicamente como punto de color junto al tipo de punto; el nombre del color se conserva como ayuda accesible.
+- Mis proyectos: área desplazable más alta y botón Nuevo proyecto bajado para no tapar la última tarjeta.
+- Orden de proyectos: activos/guardados primero y finalizados después.
+
+No se han modificado las fórmulas ni los cálculos del contador.

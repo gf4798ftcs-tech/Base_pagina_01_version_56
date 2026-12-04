@@ -1,0 +1,14 @@
+BASE PÁGINA 01 — VERSIÓN 08
+
+Base: versión 07.
+Cambio único: selector visible de Tipo de punto.
+
+Se corrigen las restricciones que podían cortar el texto:
+- El botón deja de ocultar el desbordamiento.
+- La etiqueta admite dos líneas si el nombre es largo.
+- Se conserva una tipografía de tamaño cómodo (17–22 px CSS según pantalla).
+- Se elimina cualquier compresión de caracteres (letter-spacing normal).
+- Se mantiene el símbolo rojo con ancho fijo y separación respecto al texto.
+- Se reserva espacio a la derecha para la flecha dibujada en la imagen.
+- El contenido queda centrado verticalmente dentro del campo.
+No se modifica el desplegable Operación ni ningún otro control.

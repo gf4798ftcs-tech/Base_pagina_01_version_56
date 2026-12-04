@@ -1,0 +1,36 @@
+BASE PÁGINA 01 — VERSIÓN 11
+COLOR DEL HILO + VALORES DEL CONTADOR
+
+Base: versión 10. Se preservan los controles aprobados de la versión 09:
+- Tipo de punto: no se modifican estilos, capas, tamaño ni posición.
+- Operación: no se modifica su diseño ni posición.
+- Cantidad: no se modifica su diseño ni posición.
+
+Correcciones:
+1. Color del hilo:
+   - La capa interactiva cubre unos píxeles más que el botón impreso en la imagen base.
+   - Se elimina el borde anaranjado/beige que asomaba alrededor del color elegido.
+   - Se elimina el recorte de texto: tamaño legible, alineación vertical y posibilidad de dos líneas.
+   - La flecha queda reservada a la derecha y no invade el nombre.
+2. Paleta ampliada:
+   - Se añade Rojo y tonos útiles: Azul marino, Celeste, Crudo, Fucsia, Granate,
+     Magenta, Morado, Mostaza, Verde menta y Verde oliva.
+   - Los nuevos tonos se aplican también a la casilla, al estado del proyecto y al historial.
+3. Puntos iniciales y puntos totales:
+   - Se corrige una regla CSS heredada que ocultaba ambos valores.
+   - Se muestran sobre las tarjetas originales, centrados y sin tapar su diseño.
+   - En la primera vuelta, Puntos iniciales muestra los puntos del anillo mágico
+     (el mismo valor que el total inicial); en las siguientes, muestra los puntos
+     heredados de la vuelta anterior.
+   - Puntos totales se recalcula al cambiar la operación o la cantidad.
+4. Contador manual:
+   - Se conserva la acción de los botones + y - y se refuerza el guardado/actualización.
+   - El contador no puede bajar de cero ni superar los puntos totales calculados.
+5. Cálculo de operaciones existente:
+   - Mantener: conserva los puntos iniciales.
+   - Aumentos: suma la cantidad indicada.
+   - Disminuciones: resta la cantidad indicada.
+   - Cadenetas: suma la cantidad indicada.
+   - La distribución uniforme sigue validándose antes de permitir terminar la vuelta.
+
+Se renueva la caché del service worker.

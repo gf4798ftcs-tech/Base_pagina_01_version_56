@@ -1,0 +1,13 @@
+BASE PÁGINA 01 — VERSIÓN 27
+Base exclusiva: versión 26.
+
+Correcciones:
+- Se limpia el arte de muestra que quedaba visible detrás y alrededor del listado de proyectos.
+- Panel opaco crema, sin que sobresalga la imagen base por laterales o debajo.
+- Se eliminan los fragmentos de hojas cortadas bajo el botón Nuevo proyecto; se conserva la decoración completa del pie.
+- Las fotografías se muestran con object-fit: contain para no cortar fotos verticales.
+- Los selectores aceptan explícitamente PDF y formatos habituales.
+- Los PDF se previsualizan con una miniatura real de su primera página mediante PDF.js, tanto al crear un proyecto como en Mis proyectos.
+- Se elimina el literal \n que aparecía en la esquina inferior izquierda.
+- Se fuerza la visibilidad del nombre del proyecto en MAYÚSCULAS, centrado y en crema en la franja marrón superior del contador.
+- No se modifican las fórmulas ni los cálculos.

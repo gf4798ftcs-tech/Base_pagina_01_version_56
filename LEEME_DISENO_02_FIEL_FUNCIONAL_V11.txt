@@ -1,0 +1,11 @@
+Mi cuaderno de croché — Diseño 02 fiel — versión 11
+
+Corrección estructural:
+- Se han retirado de la pantalla los selectores superpuestos de las versiones anteriores.
+- Se utilizan los controles originales de la aplicación: selector de punto, operación, cantidad y color del hilo.
+- Los controles originales se han colocado en las casillas ya impresas en el diseño. No se han añadido casillas nuevas.
+- Se mantienen sus IDs, listeners y estado, por lo que las selecciones siguen conectadas con los cálculos y el historial.
+- El botón de selección de foto se muestra dentro del espacio decorativo al seleccionar «Otros».
+- Se conserva el selector de punto con su símbolo y texto centrados verticalmente.
+
+Esta versión es independiente de la v10. Mantén la v10 como copia de seguridad.
